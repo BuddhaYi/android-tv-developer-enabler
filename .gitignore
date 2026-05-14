@@ -1,0 +1,20 @@
+# Build artifacts
+build/
+*.class
+*.dex
+*.zip
+unsigned.apk
+aligned.apk
+base.apk
+
+# Signing
+debug.keystore
+*.idsig
+*.jks
+
+# Editor / OS
+.DS_Store
+.idea/
+*.iml
+*.swp
+.vscode/
